@@ -1,6 +1,7 @@
 """CoalesceMux: Single-Flight Request Collapsing Engine."""
 
 import asyncio
+import inspect
 from typing import Any, Callable, Dict
 
 
@@ -26,7 +27,7 @@ class SingleFlightGroup:
         self._in_flight[key] = future
 
         try:
-            if asyncio.iscoroutinefunction(fn):
+            if inspect.iscoroutinefunction(fn):
                 result = await fn(*args, **kwargs)
             else:
                 result = fn(*args, **kwargs)
