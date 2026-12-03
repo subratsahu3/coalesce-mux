@@ -1,5 +1,8 @@
 # CoalesceMux: Single-Flight Request Collapser
 
+**Live Interactive Web App:** [https://subratsahu3.github.io/coalesce-mux/](https://subratsahu3.github.io/coalesce-mux/)
+
+
 A high-performance single-flight request coalescing gateway for Python `asyncio` applications, eliminating thundering herd and cache stampede storms.
 
 ## Features
