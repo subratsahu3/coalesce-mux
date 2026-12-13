@@ -1,5 +1,7 @@
 # CoalesceMux: Single-Flight Request Collapser
 
+[![CI](https://github.com/subratsahu3/coalesce-mux/actions/workflows/ci.yml/badge.svg)](https://github.com/subratsahu3/coalesce-mux/actions/workflows/ci.yml)
+
 **Live Interactive Web App:** [https://subratsahu3.github.io/coalesce-mux/](https://subratsahu3.github.io/coalesce-mux/)
 
 
